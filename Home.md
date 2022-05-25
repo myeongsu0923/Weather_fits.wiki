@@ -5,11 +5,11 @@
 <img src="https://user-images.githubusercontent.com/102271691/170249520-1e02dc87-fe2a-4c02-b35b-adda3add7c44.jpg" width="300" height="450"/>
 
 ## 구성
-** 개발 환경 **
+**개발 환경**
 - Server : Ubuntu 18.04 LTS
 - IDE : goorm, Visual Studio Code
 - Web Framework : flask
 - Languages : python
 - Service platform : Kakao i Open Builder & Kakao REST_API
 
-** 각 소스별 기능 **
+**각 소스별 기능**
