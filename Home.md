@@ -49,4 +49,5 @@
 - [미세먼지 정보](https://github.com/myeongsu0923/Weather_fits/wiki/Particulate)
 - [기온별 옷 추천](https://github.com/myeongsu0923/Weather_fits/wiki/Recommand_Clothes)
 - [음악추천](https://github.com/myeongsu0923/Weather_fits/wiki/Recommand_Music)
-<br>*데모동영상*(https://plusz47.tistory.com/m/3)
+<br>*데모동영상*
+[demo](https://plusz47.tistory.com/m/3)
