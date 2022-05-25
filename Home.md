@@ -4,7 +4,8 @@
 지역별 기온 및 미세먼지와 이를 토대로 기온별 옷 추천해주는 카카오톡 챗봇입니다.
 
 <img src="https://user-images.githubusercontent.com/102271691/170249520-1e02dc87-fe2a-4c02-b35b-adda3add7c44.jpg" width="300" height="450"/>
-<img src="https://user-images.githubusercontent.com/102271691/170246089-b6c7d412-60d2-4d75-b606-13d74ff734c6.jpg" width="320" height="450"/>
+<img src="https://user-images.githubusercontent.com/102271691/170270301-8c61e146-5b17-413f-97f2-195f6625da94.jpg" width="320" height="450"/>
+
 
 ## - 구성
 **개발 환경**
