@@ -34,3 +34,6 @@
     $ cd Weather_fits
     $ python kakaoBot.py
 
+## 🛠기능 및 동작 과정
+### 📱기능
+
