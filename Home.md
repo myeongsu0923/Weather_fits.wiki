@@ -18,3 +18,14 @@
 - Weather.py : 날씨 데이터 크롤링 및 처리, 옷 추천 제공
 - searchObject.py : 노래 추천 소스 
 - Music_carwling.py : 음악 데이터 크롤링
+
+## 📜봇 & 서버 테스트
+### 사전 설치 프로그램
+
+    $ git clone https://github.com/myeongsu0923/Weather_fits.git
+    $ pip install -r requirements.txt
+
+### 웹 서버 실행
+    $ cd Weather_fits
+    $ python kakaoBot.py
+
