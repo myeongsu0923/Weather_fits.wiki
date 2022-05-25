@@ -1,0 +1,15 @@
+# - 날씨 데이터를 통한 기온별 옷 추천 챗봇
+아래와 같은 사진을 참고하여 카카오톡 오픈빌더를 통해 날씨 데이터를 수집하여<br>
+지역별 기온 및 미세먼지와 이를 토대로 기온별 옷 추천해주는 카카오톡 챗봇입니다.
+
+<img src="https://user-images.githubusercontent.com/102271691/170249520-1e02dc87-fe2a-4c02-b35b-adda3add7c44.jpg" width="300" height="450"/>
+
+## 구성
+** 개발 환경 **
+- Server : Ubuntu 18.04 LTS
+- IDE : goorm, Visual Studio Code
+- Web Framework : flask
+- Languages : python
+- Service platform : Kakao i Open Builder & Kakao REST_API
+
+** 각 소스별 기능 **
