@@ -19,6 +19,11 @@
 - searchObject.py : 노래 추천 소스 
 - Music_carwling.py : 음악 데이터 크롤링
 
+**파일**
+- music_link.txt : 음악 데이터파일
+- cityNumber.csv : 지역 번호 csv 파일
+- wearing.csv : 기온별 옷 정보
+
 ## 📜봇 & 서버 테스트
 ### 사전 설치 프로그램
 
