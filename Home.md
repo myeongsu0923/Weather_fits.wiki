@@ -51,4 +51,4 @@
 - [음악추천](https://github.com/myeongsu0923/Weather_fits/wiki/Recommand_Music)
 
 **데모 동영상**
-[demo](https://plusz47.tistory.com/m/3)
+- [demo](https://plusz47.tistory.com/m/3)
