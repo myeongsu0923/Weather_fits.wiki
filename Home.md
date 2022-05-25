@@ -45,3 +45,7 @@
 
 ### 작동 화면
 **아래의 링크를 클릭해주세요**
+- ![날씨정보](https://github.com/myeongsu0923/Weather_fits/wiki/Weather)
+- ![미세먼지 정보](https://github.com/myeongsu0923/Weather_fits/wiki/Particulate)
+- ![기온별 옷 추천](https://github.com/myeongsu0923/Weather_fits/wiki/Recommand_Clothes)
+- ![음악추천](https://github.com/myeongsu0923/Weather_fits/wiki/Recommand_Music)
